@@ -5,6 +5,6 @@
 	"main": "bin/plugin.js",
 	"private": true,
 	"dependencies": {
-		"ws": "^8.18.0"
+		"ws": "^8.23.1"
 	}
 }
